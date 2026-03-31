@@ -1,0 +1,35 @@
+graph TD
+  N0["src/cli/index.ts"]
+  N1[/"src/daemon/index.ts"/]
+  N2["src/daemon/watcher.ts"]
+  N3[/"src/orchestrator/index.ts"/]
+  N4["src/orchestrator/pipeline.ts"]
+  N5["src/orchestrator/config.ts"]
+  N6[/"src/pr/index.ts"/]
+  N7[/"src/version/index.ts"/]
+  N8["src/pr/creator.ts"]
+  N9["src/version/bumper.ts"]
+  N10[/"src/changelog/index.ts"/]
+  N11[/"src/git/index.ts"/]
+  N12["src/changelog/generator.ts"]
+  N13["src/git/operations.ts"]
+  N14["src/git/types.ts"]
+  N15["src/utils/logger.ts"]
+  N16["src/utils/exec.ts"]
+  N17{{"commander"}}
+  N0 --> N17
+  N18{{"chalk"}}
+  N0 --> N18
+  N15 --> N18
+  N19{{"node:fs"}}
+  N4 --> N19
+  N9 --> N19
+  N20{{"node:path"}}
+  N4 --> N20
+  N9 --> N20
+  N21{{"ora"}}
+  N4 --> N21
+  N22{{"semver"}}
+  N9 --> N22
+  N23{{"node:child_process"}}
+  N16 --> N23

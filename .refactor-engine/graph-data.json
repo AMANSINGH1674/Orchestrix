@@ -1,0 +1,71 @@
+{
+  "stats": {
+    "totalFiles": 17,
+    "totalEdges": 0,
+    "externalPackages": 7,
+    "orphanFiles": 17,
+    "circularDeps": 0
+  },
+  "mostImported": [],
+  "mostDependencies": [
+    {
+      "file": "src/cli/index.ts",
+      "count": 0
+    },
+    {
+      "file": "src/daemon/index.ts",
+      "count": 0
+    },
+    {
+      "file": "src/daemon/watcher.ts",
+      "count": 0
+    },
+    {
+      "file": "src/orchestrator/index.ts",
+      "count": 0
+    },
+    {
+      "file": "src/orchestrator/pipeline.ts",
+      "count": 0
+    },
+    {
+      "file": "src/orchestrator/config.ts",
+      "count": 0
+    },
+    {
+      "file": "src/pr/index.ts",
+      "count": 0
+    },
+    {
+      "file": "src/version/index.ts",
+      "count": 0
+    },
+    {
+      "file": "src/pr/creator.ts",
+      "count": 0
+    },
+    {
+      "file": "src/version/bumper.ts",
+      "count": 0
+    }
+  ],
+  "refactoringOrder": [
+    "src/version/index.ts",
+    "src/version/bumper.ts",
+    "src/utils/logger.ts",
+    "src/utils/exec.ts",
+    "src/pr/index.ts",
+    "src/pr/creator.ts",
+    "src/orchestrator/pipeline.ts",
+    "src/orchestrator/index.ts",
+    "src/orchestrator/config.ts",
+    "src/git/types.ts",
+    "src/git/operations.ts",
+    "src/git/index.ts",
+    "src/daemon/watcher.ts",
+    "src/daemon/index.ts",
+    "src/cli/index.ts",
+    "src/changelog/index.ts",
+    "src/changelog/generator.ts"
+  ]
+}

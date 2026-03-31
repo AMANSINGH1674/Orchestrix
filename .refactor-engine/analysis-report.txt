@@ -1,0 +1,14 @@
+=== Dependency Graph Analysis ===
+
+Files:              17
+Dependencies:       0
+External Packages:  7
+Orphan Files:       17
+Circular Deps:      0
+
+Files With Most Dependencies:
+  0 deps  src/cli/index.ts
+  0 deps  src/daemon/index.ts
+  0 deps  src/daemon/watcher.ts
+  0 deps  src/orchestrator/index.ts
+  0 deps  src/orchestrator/pipeline.ts
