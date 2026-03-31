@@ -1,4 +1,4 @@
-# Release Manager
+# Orchestrix
 
 Fully autonomous release orchestration for Node.js projects. Monitors a git repository, parses conventional commits, generates changelogs, bumps semver versions, creates release branches, and opens pull requests — all without manual intervention.
 
